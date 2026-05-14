@@ -1,0 +1,165 @@
+:root {
+  --bg: #f3f6fb;
+  --card: #ffffff;
+  --text: #1d2433;
+  --muted: #5f6b85;
+  --primary: #2c6bed;
+  --primary-dark: #1f56c4;
+  --border: #dbe3f0;
+  --danger: #c92a2a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(125deg, #15803d 0%, #16a34a 45%, #dc2626 55%, #b91c1c 100%);
+  color: var(--text);
+}
+
+.container {
+  width: min(680px, 92%);
+  margin: 2.5rem auto;
+}
+
+.page-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.site-logo {
+  width: 3rem;
+  height: 3rem;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.subtitle {
+  margin: 0.5rem 0 1.5rem;
+  color: var(--muted);
+}
+
+.container > .page-title,
+.container > .subtitle {
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+.container > .subtitle {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.25rem;
+  box-shadow: 0 8px 22px rgba(21, 39, 89, 0.08);
+  margin-bottom: 1rem;
+}
+
+.field {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.45rem;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+input:focus {
+  border-color: var(--primary);
+  outline: 2px solid rgba(44, 107, 237, 0.2);
+}
+
+.actions {
+  display: flex;
+  gap: 0.7rem;
+  margin-top: 0.4rem;
+}
+
+button {
+  border: 0;
+  background: var(--primary);
+  color: #fff;
+  padding: 0.72rem 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  background: var(--primary-dark);
+}
+
+button.secondary {
+  background: #eef3ff;
+  color: #24438c;
+}
+
+button.secondary:hover {
+  background: #dde8ff;
+}
+
+.result h2 {
+  margin-top: 0;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.9rem;
+}
+
+.label {
+  display: block;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.value {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.error {
+  min-height: 1.1rem;
+  color: var(--danger);
+  margin-top: 0.9rem;
+  font-size: 0.95rem;
+}
+
+.site-footer {
+  width: min(680px, 92%);
+  margin: 2rem auto 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+  text-align: center;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.9rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
